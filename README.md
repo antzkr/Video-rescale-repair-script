@@ -15,7 +15,7 @@ As long as your system can run ffmpeg, the system requirements are sufficient. T
 
 Video filetypes supported are:
 
-mp4, avi, mkv, webm, 3gp, flv, wmv, mts, and mov.
+mp4, avi, mpeg, mkv, webm, 3gp, flv, wmv, mts, and mov.
 
 
 This script was designed to run on linux debian clones (eg. ubuntu, mint, debian etc). Other linux derivatives, such as arch, are unsupported.
