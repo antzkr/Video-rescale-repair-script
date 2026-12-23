@@ -1,6 +1,6 @@
 # Video Rescale and Repair Script
 
-Version 3.3
+Version 3.4
 
 
 # PURPOSE
