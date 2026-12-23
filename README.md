@@ -7,7 +7,7 @@ Version 3.4
 
 A simple bash script to batch convert videos to target resolution or repair damaged video files using ffmpeg. A quick and easy way to handle videos without messing about with long ffmpeg flags or running bloated (and shady) conversion software. No fluff, just straightforward conversion. Feel free to inspect the script and make your own changes.
 
-Minimal system resource usage and is well suited to running in a no GUI environment.
+Minimal system resource usage and is well suited to running in a headless (no GUI) environment.
 
 # SYSTEM REQUIREMENTS
 
